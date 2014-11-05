@@ -85,7 +85,7 @@ https://github.com/NREL/OpenStudio/blob/develop/doc/ContinuousIntegration.md
 
  - Install dependencies for OpenStudio and EnergyPlus
    ```sh
-   sudo apt-get install dpkg-dev git cmake-curses-gui qt5-default libqt5webkit5-dev libboost1.55-all-dev ruby2.0 libssl-dev libxt-dev doxygen graphviz ruby2.0-dev python2.7 python-pip cppcheck
+   sudo apt-get install dpkg-dev git cmake-curses-gui qt5-default libqt5webkit5-dev libboost1.55-all-dev ruby2.0 libssl-dev libxt-dev doxygen graphviz ruby2.0-dev python2.7 python-pip cppcheck gfortran
    ```
    
  - Install EnergyPlus 8.1 (Required for OpenStudio)
@@ -139,7 +139,7 @@ exit
    - EnergyPlus 8.1 http://apps1.eere.energy.gov/buildings/energyplus/download/SetEPlusV810009-win-64.exe
    - Visual Studio Express 2013 For Windows Desktop with Update 3 (or later) *Windows Desktop version is CRITICAL* http://www.microsoft.com/en-us/download/details.aspx?id=43733
    - git (enable add to path) http://www.git-scm.com/download/win
-
+   - gfortran http://sourceforge.net/projects/mingw/files/Installer/
    
  - Install boto modules (use git bash)
    ```sh
@@ -173,7 +173,7 @@ exit
    ```sh
    sudo pip install boto
    ```
-   
+ - Install gfortran https://gcc.gnu.org/wiki/GFortranBinaries#MacOS
  - Install ruby modules
    ```sh
    sudo gem install octokit activesupport
