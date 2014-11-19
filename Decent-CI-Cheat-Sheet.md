@@ -85,6 +85,8 @@ https://github.com/NREL/OpenStudio/blob/develop/doc/ContinuousIntegration.md
 
  - Install dependencies for OpenStudio and EnergyPlus
    ```sh
+   sudo apt-get update
+   sudo apt-get dist-upgrade
    sudo apt-get install dpkg-dev git cmake-curses-gui qt5-default libqt5webkit5-dev libboost1.55-all-dev ruby2.0 libssl-dev libxt-dev doxygen graphviz ruby2.0-dev python2.7 python-pip cppcheck gfortran
    ```
    
@@ -110,7 +112,7 @@ exit
    
  - Install ruby modules
    ```sh
-   sudo gem install octokit activesupport
+   sudo gem2.0 install octokit activesupport
    ```
    
  - Clone ci runner
@@ -121,7 +123,7 @@ exit
  - Run ci
    ```sh
    cd run_ci
-   ruby ./run_ci.rb ci_runs  --disable-ssl-verification --aws-access-key-id=<aws-key> --aws-secret-access-key=<aws-secretkey> false <githubkey> NREL/EnergyPlusTeam NREL/OpenStudio
+   ruby2.0 ./run_ci.rb ci_runs  --disable-ssl-verification --aws-access-key-id=<aws-key> --aws-secret-access-key=<aws-secretkey> false <githubkey> NREL/EnergyPlus NREL/OpenStudio
    ```
    
 
@@ -130,7 +132,6 @@ exit
  - Install dependencies for OpenStudio and EnergyPlus
    - Boost 1.55, both 32bit and 64bit http://sourceforge.net/projects/boost/files/boost-binaries/1.55.0-build2/
    - Qt 5.3 32bit / 64bit / opengl. Use the web installer, be sure to pick the MSVC2013 opengl versions http://www.qt.io/download-open-source/
-   - Add `c:/Qt/5.3/msvc2013_64_opengl` to the path
    - CMake 3.0.x (enable add to path) http://www.cmake.org/download/
    - Ruby 2.0+ (32 or 64) (enable add to path) https://www.ruby-lang.org/en/downloads/
    - Python 2.7 (32 or 64) (enable add to path) https://www.python.org/downloads/release/python-278/
