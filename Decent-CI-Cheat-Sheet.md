@@ -137,7 +137,7 @@ exit
    - NSIS 2.46 http://nsis.sourceforge.net/Download
    - Python pip https://pip.pypa.io/en/latest/installing.html
    - EnergyPlus 8.1 http://apps1.eere.energy.gov/buildings/energyplus/download/SetEPlusV810009-win-64.exe
-   - Visual Studio Express 2013 For Windows Desktop with Update 3 (or later) *Windows Desktop version is CRITICAL* http://www.microsoft.com/en-us/download/details.aspx?id=43733
+   - Visual Studio Community 2013 Update 4 (or later) http://www.visualstudio.com/en-us/visual-studio-homepage-vs.aspx
    - git (enable add to path) http://www.git-scm.com/download/win
    - gfortran http://sourceforge.net/projects/mingw/files/Installer/
    
