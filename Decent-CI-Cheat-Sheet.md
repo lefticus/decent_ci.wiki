@@ -112,7 +112,7 @@ exit
    
  - Install ruby modules
    ```sh
-   sudo gem2.0 install octokit activesupport
+   sudo gem2.0 install octokit activesupport le
    ```
    
  - Clone ci runner
@@ -123,7 +123,7 @@ exit
  - Run ci
    ```sh
    cd run_ci
-   ruby2.0 ./run_ci.rb ci_runs  --disable-ssl-verification --aws-access-key-id=<aws-key> --aws-secret-access-key=<aws-secretkey> false <githubkey> NREL/EnergyPlus NREL/OpenStudio
+   ruby2.0 ./run_ci.rb ci_runs  --disable-ssl-verification --aws-access-key-id=<aws-key> --aws-secret-access-key=<aws-secretkey>  --logentries-key=<key> false <githubkey> NREL/EnergyPlus NREL/OpenStudio
    ```
    
 
@@ -149,7 +149,7 @@ exit
    
  - Install ruby modules (use git bash)
    ```sh
-   gem install octokit activesupport
+   gem install octokit activesupport le
    ```
    
  - Clone ci runner (use git bash)
@@ -160,7 +160,7 @@ exit
  - Run ci (use git bash)
    ```sh
    cd run_ci
-   ruby ./run_ci.rb ci_runs  --disable-ssl-verification --aws-access-key-id=<aws-key> --aws-secret-access-key=<aws-secretkey> false <githubkey> NREL/EnergyPlusTeam NREL/OpenStudio
+   ruby ./run_ci.rb ci_runs  --disable-ssl-verification --aws-access-key-id=<aws-key> --aws-secret-access-key=<aws-secretkey>  --logentries-key=<key> false <githubkey> NREL/EnergyPlusTeam NREL/OpenStudio
    ```
 
 ### Mac
@@ -177,7 +177,7 @@ exit
  - Install gfortran https://gcc.gnu.org/wiki/GFortranBinaries#MacOS
  - Install ruby modules
    ```sh
-   sudo gem install octokit activesupport
+   sudo gem install octokit activesupport le
    ```
    
  - Clone ci runner
@@ -188,5 +188,5 @@ exit
  - Run ci
    ```sh
    cd run_ci
-   ruby ./run_ci.rb ci_runs  --disable-ssl-verification --aws-access-key-id=<aws-key> --aws-secret-access-key=<aws-secretkey> false <githubkey> NREL/EnergyPlusTeam NREL/OpenStudio
+   ruby ./run_ci.rb ci_runs  --disable-ssl-verification --aws-access-key-id=<aws-key> --aws-secret-access-key=<aws-secretkey> --logentries-key=<key> false <githubkey> NREL/EnergyPlusTeam NREL/OpenStudio
    ```
