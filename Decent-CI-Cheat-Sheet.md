@@ -114,7 +114,12 @@ exit
    ```sh
    sudo gem2.0 install octokit activesupport le
    ```
-   
+ 
+ - Install tools for running coverage. Note that coverage can only work with gcc right now due to compiler limitations.
+   ```sh
+   sudo apt-get install lcov gcovr
+   ```
+
  - Clone ci runner
    ```sh
    git clone https://gist.github.com/10914850.git run_ci
