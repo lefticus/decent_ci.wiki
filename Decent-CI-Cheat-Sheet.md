@@ -104,10 +104,15 @@ https://github.com/NREL/OpenStudio/blob/develop/doc/ContinuousIntegration.md
 apt-get install clang-3.5
 exit
    ```
-   
- - Install boto modules
+
+ - Install python modules
    ```sh
-   sudo pip install boto
+   sudo apt-get install python3 python3-yaml python3-matplotlib
+   ```   
+
+ - Install python pip modules
+   ```sh
+   sudo pip install boto gitpython pygithub
    ```
    
  - Install ruby modules
@@ -131,6 +136,11 @@ exit
    ruby2.0 ./run_ci.rb ci_runs  --disable-ssl-verification --aws-access-key-id=<aws-key> --aws-secret-access-key=<aws-secretkey>  --logentries-key=<key> false <githubkey> NREL/EnergyPlus NREL/OpenStudio
    ```
    
+ - Install latest pandoc
+   https://github.com/jgm/pandoc/releases
+
+ - Install latest wkhtmltopdf
+   http://wkhtmltopdf.org/downloads.html
 
 ### Windows
 
@@ -147,9 +157,9 @@ exit
    - git (enable add to path) http://www.git-scm.com/download/win
    - gfortran http://sourceforge.net/projects/mingw/files/Installer/
    
- - Install boto modules (use git bash)
+ - Install python pip modules (use git bash)
    ```sh
-   pip install boto
+   pip install boto gitpython pygithub
    ```
    
  - Install ruby modules (use git bash)
@@ -168,6 +178,13 @@ exit
    ruby ./run_ci.rb ci_runs  --disable-ssl-verification --aws-access-key-id=<aws-key> --aws-secret-access-key=<aws-secretkey>  --logentries-key=<key> false <githubkey> NREL/EnergyPlusTeam NREL/OpenStudio
    ```
 
+ - Install latest pandoc
+   https://github.com/jgm/pandoc/releases
+
+ - Install latest wkhtmltopdf
+   http://wkhtmltopdf.org/downloads.html
+
+
 ### Mac
  - Install xcode
  - Install cmake http://www.cmake.org/download/
@@ -175,9 +192,9 @@ exit
  - Add Qt bin dir to path so that qmake can be found automatically
  - Install EnergyPlus 8.1 (needed for OpenStudio builds) http://apps1.eere.energy.gov/buildings/energyplus/download/SetEPlusV810009-mac-64.dmg
  - Install PackageMaker - Download the Auxiliary Tools for Xcode - Late July 2012 from https://developer.apple.com/downloads/ then drag PackageMaker.app to /Applications/
- - Install boto modules
+ - Install python modules
    ```sh
-   sudo pip install boto
+   pip install boto gitpython pygithub
    ```
  - Install gfortran https://gcc.gnu.org/wiki/GFortranBinaries#MacOS
  - Install ruby modules
@@ -195,3 +212,9 @@ exit
    cd run_ci
    ruby ./run_ci.rb ci_runs  --disable-ssl-verification --aws-access-key-id=<aws-key> --aws-secret-access-key=<aws-secretkey> --logentries-key=<key> false <githubkey> NREL/EnergyPlusTeam NREL/OpenStudio
    ```
+
+ - Install latest pandoc
+   https://github.com/jgm/pandoc/releases
+
+ - Install latest wkhtmltopdf
+   http://wkhtmltopdf.org/downloads.html
