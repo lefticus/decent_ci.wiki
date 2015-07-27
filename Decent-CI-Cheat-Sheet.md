@@ -90,7 +90,7 @@ https://github.com/NREL/OpenStudio/blob/develop/doc/ContinuousIntegration.md
    sudo apt-get install dpkg-dev git cmake-curses-gui qt5-default libqt5webkit5-dev libboost1.55-all-dev ruby2.0 libssl-dev libxt-dev doxygen graphviz ruby2.0-dev python2.7 python-pip cppcheck gfortran ttf-mscorefonts-installer
    ```
    
- - Install EnergyPlus 8.1 (Required for OpenStudio)
+ - Install EnergyPlus 8.3 (Required for OpenStudio)
    ```sh
    wget https://github.com/NREL/EnergyPlus/releases/download/v8.3.0/EnergyPlus-8.3.0-6d97d074ea-Linux-x86_64.sh
    sudo sh EnergyPlus-8.3.0-6d97d074ea-Linux-x86_64.sh
@@ -147,7 +147,7 @@ exit
  - Install dependencies for OpenStudio and EnergyPlus
    - Boost 1.55, both 32bit and 64bit http://sourceforge.net/projects/boost/files/boost-binaries/1.55.0-build2/
    - Qt 5.3 32bit / 64bit / opengl. Use the web installer, be sure to pick the MSVC2013 opengl versions http://www.qt.io/download-open-source/
-   - CMake 3.0.x (enable add to path) http://www.cmake.org/download/
+   - CMake 3.2.x (enable add to path) http://www.cmake.org/download/
    - Ruby 2.0+ (32 or 64) (enable add to path) https://www.ruby-lang.org/en/downloads/
    - Python 2.7 (32 or 64) (enable add to path) https://www.python.org/downloads/release/python-278/
    - NSIS 2.46 http://nsis.sourceforge.net/Download
