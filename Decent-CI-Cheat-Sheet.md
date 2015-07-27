@@ -92,8 +92,8 @@ https://github.com/NREL/OpenStudio/blob/develop/doc/ContinuousIntegration.md
    
  - Install EnergyPlus 8.1 (Required for OpenStudio)
    ```sh
-   wget http://apps1.eere.energy.gov/buildings/energyplus/download/SetEPlusV810009-lin-64.sh
-   sudo sh SetEPlusV810009-lin-64.sh
+   wget https://github.com/NREL/EnergyPlus/releases/download/v8.3.0/EnergyPlus-8.3.0-6d97d074ea-Linux-x86_64.sh
+   sudo sh EnergyPlus-8.3.0-6d97d074ea-Linux-x86_64.sh
    ```
    
  - Install clang-3.5
@@ -152,7 +152,7 @@ exit
    - Python 2.7 (32 or 64) (enable add to path) https://www.python.org/downloads/release/python-278/
    - NSIS 2.46 http://nsis.sourceforge.net/Download
    - Python pip https://pip.pypa.io/en/latest/installing.html
-   - EnergyPlus 8.1 http://apps1.eere.energy.gov/buildings/energyplus/download/SetEPlusV810009-win-64.exe
+   - EnergyPlus 8.3 https://github.com/NREL/EnergyPlus/releases/download/v8.3.0/EnergyPlus-8.3.0-6d97d074ea-Windows-x86_64.exe
    - Visual Studio Community 2013 Update 4 (or later) http://www.visualstudio.com/en-us/visual-studio-homepage-vs.aspx
    - git (enable add to path) http://www.git-scm.com/download/win
    - gfortran http://sourceforge.net/projects/mingw/files/Installer/
@@ -190,7 +190,7 @@ exit
  - Install cmake http://www.cmake.org/download/
  - Install Qt http://www.qt.io/download-open-source/
  - Add Qt bin dir to path so that qmake can be found automatically
- - Install EnergyPlus 8.1 (needed for OpenStudio builds) http://apps1.eere.energy.gov/buildings/energyplus/download/SetEPlusV810009-mac-64.dmg
+ - Install EnergyPlus 8.3 (needed for OpenStudio builds) https://github.com/NREL/EnergyPlus/releases/download/v8.3.0/EnergyPlus-8.3.0-6d97d074ea-Darwin-x86_64.dmg
  - Install PackageMaker - Download the Auxiliary Tools for Xcode - Late July 2012 from https://developer.apple.com/downloads/ then drag PackageMaker.app to /Applications/
  - Install python modules
    ```sh
