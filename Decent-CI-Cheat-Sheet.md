@@ -87,7 +87,7 @@ https://github.com/NREL/OpenStudio/blob/develop/doc/ContinuousIntegration.md
    ```sh
    sudo apt-get update
    sudo apt-get dist-upgrade
-   sudo apt-get install dpkg-dev git cmake-curses-gui qt5-default libqt5webkit5-dev libboost1.55-all-dev ruby2.0 libssl-dev libxt-dev doxygen graphviz ruby2.0-dev python2.7 python-pip cppcheck gfortran ttf-mscorefonts-installer
+   sudo apt-get install dpkg-dev git cmake-curses-gui qt5-default libqt5webkit5-dev libboost1.55-all-dev ruby2.0 libssl-dev libxt-dev doxygen graphviz ruby2.0-dev python2.7 python-pip cppcheck gfortran ttf-mscorefonts-installer valgrind
    ```
    
  - Install EnergyPlus 8.3 (Required for OpenStudio)
