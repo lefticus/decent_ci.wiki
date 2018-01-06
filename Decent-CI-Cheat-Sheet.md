@@ -1,4 +1,4 @@
-# CI Cheat Cheat
+# CI Cheat Sheet
 
 ## General Notes
 
